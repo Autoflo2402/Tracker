@@ -1,0 +1,25 @@
+KRAFT TRACKER – Installation aufs Smartphone
+
+Eine PWA braucht eine https-Adresse (als lokale Datei geht der Offline-Modus nicht).
+Der Hoster liefert nur die Dateien aus – deine Trainingsdaten bleiben ausschließlich
+auf deinem Handy (localStorage) und werden nirgends hochgeladen.
+
+1) Ordner "kraft-tracker" (Inhalt dieser ZIP) bei https://app.netlify.com/drop hochziehen
+   (alternativ GitHub Pages oder Cloudflare Pages). Du bekommst eine Adresse wie https://xyz.netlify.app
+   Update: Dateien einfach erneut hochziehen (bei Netlify Drop: bestehende Site -> Deploys -> Dateien ablegen).
+2) Adresse auf dem Handy öffnen und EINMAL mit Internet komplett laden (lädt auch die Retro-Schriften in den Cache).
+3) iPhone (Safari): Teilen-Symbol -> "Zum Home-Bildschirm"
+   Android (Chrome): Menü ⋮ -> "App installieren"
+4) Fertig: startet wie eine App, auch ohne Netz.
+
+ERINNERUNG (3x pro Woche)
+- In der App: Einstellungen -> Erinnerung. Wochenziel, Trainingstage und Uhrzeit wählen.
+- Zuverlässig: "Kalender-Erinnerung (.ics)" antippen und die Datei im Kalender öffnen.
+  Das legt wöchentlich wiederkehrende Termine mit Alarm an (iPhone und Android).
+- Zusätzlich: "Benachrichtigungen einschalten" (Erlaubnis bestätigen). Sicher nur bei geöffneter App,
+  im Hintergrund nur Android/Chrome mit installierter App und nicht garantiert. iPhone: nein.
+
+Hinweise
+- Daten sind pro Gerät. Regelmäßig in der App: Einstellungen -> Backup (JSON).
+- iPhone: Wenn die App wochenlang nicht geöffnet wird, kann iOS Daten löschen -> Backup machen.
+- Nach Änderungen an Dateien in sw.js die VERSION erhöhen (aktuell kraft-v2), sonst bleibt die alte Version im Cache.
