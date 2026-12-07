@@ -1,5 +1,5 @@
 // Kraft Tracker – Offline-Cache. Bei Änderungen an Dateien VERSION erhöhen.
-const VERSION = 'kraft-v2';
+const VERSION = 'kraft-v3';
 const CFG = 'kraft-cfg'; // Erinnerungs-Einstellungen, von der App geschrieben
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
